@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.tmp
+kasa.db
+sistem_cache.png
+yedek_arsiv.zip
+kasa.vault
+.cyberkey.bin
