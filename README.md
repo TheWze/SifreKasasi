@@ -37,7 +37,7 @@ Kasa dosyası diskte şu düzende saklanır:
 Python **3.11 veya üzeri** gereklidir (`sqlite3` içindeki `serialize`/`deserialize` desteği için).
 
 ```bash
-git clone [https://github.com/tmertarin/](https://github.com/tmertarin/)SifreKasasi.git
+git clone [https://github.com/thewze/](https://github.com/thewze/)SifreKasasi.git
 cd SifreKasasi
 pip install -r requirements.txt
 python main.py
